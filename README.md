@@ -4,13 +4,13 @@ Install tracks and mods for NASCAR 26 by dragging them onto a window. It keeps t
 
 ## Download
 
-**[NASCAR 26 Mod Manager 1.0.23](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.23/NASCAR26-ModManager-1.0.23.zip)** - unzip it anywhere (e.g. Documents), start `NASCAR26 Mod Manager.exe`, then drag a track or mod `.zip` onto its window.
+**[NASCAR 26 Mod Manager 1.0.24](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.24/NASCAR26-ModManager-1.0.24.zip)** - unzip it anywhere (e.g. Documents), start `NASCAR26 Mod Manager.exe`, then drag a track or mod `.zip` onto its window.
 
 Windows may say "Windows protected your PC" the first time because the app is new: click **More info**, then **Run anyway**.
 
 ## Offline only
 
-Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, press **Play online (no mods)** in the Mod Manager: that start of the game has no mods at all, and your mods are back the next time you start the game normally.
+Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, switch the Mod Manager to **Online mode (mods off)**: every start of the game then has no mods at all, from the Mod Manager or from Steam, until you switch back to **Offline mode (mods on)**. Your mods stay installed either way.
 
 ## Tracks and mods
 

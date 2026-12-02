@@ -109,10 +109,10 @@
   }
  },
  "manager": {
-  "version": "1.0.23",
-  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.23/NASCAR26-ModManager-1.0.23.zip",
-  "sha256": "c3eb210d13d849b40720e1d47544b0e647f5068c51fc052c2040693b9aaf368f",
-  "notes": "NASCAR 26 can't start while the Mod Manager is installing or updating mods. If NASCAR 26 is stuck running in the background with no window (after it hung while closing or crashed), the Mod Manager now says so and can end it, instead of saying the game is open."
+  "version": "1.0.24",
+  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.24/NASCAR26-ModManager-1.0.24.zip",
+  "sha256": "99a4546c79000d9d92e2f5726adde18cad2069ace3ae91792b216aa2a3905108",
+  "notes": "Online mode / Offline mode: switch the Mod Manager to Online mode (mods off) to race online - it stays on, from the Mod Manager or from Steam, until you switch back to Offline mode (mods on). The mode in use is green, the other red. Loader 1.3.3. Tools: Check for game update / Fix after game update removed (fixes come as updates)."
  },
- "updated": "2026-11-24T12:19:23"
+ "updated": "2026-12-01T22:07:43"
 }
