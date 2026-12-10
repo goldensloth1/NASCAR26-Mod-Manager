@@ -19,6 +19,11 @@
    "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/tracklist-26790457/TrackList-26790457.zip",
    "sha256": "838ef099b179eb3a81110127da1696eed98c96142d360d5cb1d4e3ac34cc682f",
    "pakchunk0_pak_sha256": "6db76f76e916cdbce5607d21f61daaa1674a9850f687140e9951c92d87f7c3ea"
+  },
+  "27268730": {
+   "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/tracklist-27268730/TrackList-27268730.zip",
+   "sha256": "da01971598028e6cc6eebe1e539c0031977d0f585942b4fedd0e785f6df5b464",
+   "pakchunk0_pak_sha256": "dd62f592dba672254b736f8cb7cbf7a08a94dd48186fa8065d580280fbf46555"
   }
  },
  "mods": {
@@ -129,10 +134,10 @@
   }
  },
  "manager": {
-  "version": "1.0.24",
-  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.24/NASCAR26-ModManager-1.0.24.zip",
-  "sha256": "99a4546c79000d9d92e2f5726adde18cad2069ace3ae91792b216aa2a3905108",
-  "notes": "Online mode / Offline mode: switch the Mod Manager to Online mode (mods off) to race online - it stays on, from the Mod Manager or from Steam, until you switch back to Offline mode (mods on). The mode in use is green, the other red. Loader 1.3.3. Tools: Check for game update / Fix after game update removed (fixes come as updates)."
+  "version": "1.0.25",
+  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.25/NASCAR26-ModManager-1.0.25.zip",
+  "sha256": "46b173c62da3112c1521d79aa86b2cacb903ac9be881a3c28a1c9882b718012e",
+  "notes": "Fixes NASCAR 26 build 27268730 (2026-12-10 update): the game closed itself about a second after start with the mods loader in it, even in Online mode. Loader 1.3.5 fixes that. Online mode now takes the loader out of the game completely, so a normal start is the plain game with no mods, even right after a game update. Track list for build 27268730 included."
  },
- "updated": "2026-12-03T18:14:31"
+ "updated": "2026-12-10T15:24:28"
 }
