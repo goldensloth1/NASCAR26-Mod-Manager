@@ -134,10 +134,10 @@
   }
  },
  "manager": {
-  "version": "1.0.25",
-  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.25/NASCAR26-ModManager-1.0.25.zip",
-  "sha256": "46b173c62da3112c1521d79aa86b2cacb903ac9be881a3c28a1c9882b718012e",
-  "notes": "Fixes NASCAR 26 build 27268730 (2026-12-10 update): the game closed itself about a second after start with the mods loader in it, even in Online mode. Loader 1.3.5 fixes that. Online mode now takes the loader out of the game completely, so a normal start is the plain game with no mods, even right after a game update. Track list for build 27268730 included."
+  "version": "1.0.26",
+  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.26/NASCAR26-ModManager-1.0.26.zip",
+  "sha256": "38d4839bf5600d484afa3f9ccd27d2e11a9eb48df06fe3509184d1ef35494cbc",
+  "notes": "Fixes 'urlopen error ... unable to get local issuer certificate' on some PCs: when Python's HTTPS certificate check fails, the Mod Manager now downloads with Windows' own certificate handling instead (every download is still checked against its sha256). Includes everything from 1.0.25 (loader 1.3.5 for NASCAR 26 build 27268730)."
  },
- "updated": "2026-12-10T15:24:28"
+ "updated": "2026-12-10T20:32:44"
 }
