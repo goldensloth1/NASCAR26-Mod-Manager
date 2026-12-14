@@ -131,6 +131,54 @@
    "sha256": "de132d208d0dc5832bf477df2dce6e0659b5cd801f0e2d78d0af158e69586c0f",
    "size": 165240935,
    "credits": []
+  },
+  "roadamerica": {
+   "name": "Road America",
+   "type": "track",
+   "description": "Road America ported with NASCAR 26 Track Studio from the Assetto Corsa track at F:\\lilski_road_america_1.0\\lilski_road_america, built on the Circuit of the Americas donor in its own menu slot (Track_RoadAmerica).",
+   "version": "1.0.0",
+   "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/roadamerica-1.0.0/RoadAmerica-1.0.0.zip",
+   "sha256": "95ed761b6435defefab46ef8468afd50da92d353c7fbd7f773b92c688574a57d",
+   "size": 232689757,
+   "credits": [
+    "Road America for Assetto Corsa - https://www.overtake.gg/downloads/road-america.32732/: LilSki"
+   ]
+  },
+  "sebring": {
+   "name": "Sebring International Raceway (Raceday)",
+   "type": "track",
+   "description": "Sebring International Raceway (Raceday) ported with NASCAR 26 Track Studio from the Assetto Corsa track at F:\\rt_sebring\\rt_sebring, built on the Circuit of the Americas donor in its own menu slot (Track_SebringInternational).",
+   "version": "1.0.0",
+   "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/sebring-1.0.0/SebringInternationalRaceway-1.0.0.zip",
+   "sha256": "b9403cc48ece32e53e41dc603b9b1bff62fec403ca208d5e0fbd19051dfd78d0",
+   "size": 515061295,
+   "credits": [
+    "Sebring 2021 for Assetto Corsa - https://www.overtake.gg/downloads/sebring-2021.13374/: Reboot Team"
+   ]
+  },
+  "spa": {
+   "name": "Spa-Francorchamps",
+   "type": "track",
+   "description": "Spa 2022 ported with NASCAR 26 Track Studio from the Assetto Corsa track at F:\\spa2022_src\\Track Installation\\assettocorsa\\content\\tracks\\spa, built on the Circuit of the Americas donor in its own menu slot (Track_Spa).",
+   "version": "1.0.0",
+   "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/spa-1.0.0/SpaFrancorchamps-1.0.0.zip",
+   "sha256": "b44c56de1c01fc4fb9aea0caa2d171d9f44592e777685311b358f9dc280206c1",
+   "size": 200056164,
+   "credits": [
+    "Spa-Francorchamps 2022 for Assetto Corsa - https://www.overtake.gg/downloads/spa-francorchamps-2022.50090/: original mod author (see link)"
+   ]
+  },
+  "kentucky": {
+   "name": "Kentucky Speedway",
+   "type": "track",
+   "description": "Kentucky Speedway, the 1.5-mile tri-oval in Sparta, Kentucky, ported from NASCAR Heat 5 into its own track slot. All four series race there: Cup 'Kentucky 400', O'Reilly 'Bluegrass 300', Truck 'Sparta 225' and ARCA 'Sparta 150', with AI, pit road and pit boxes, practice, qualifying and race scenes, and the event logos. Track data and art: NASCAR Heat 5 by Monster Games. Offline only.",
+   "version": "1.0.0",
+   "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/kentucky-1.0.0/KentuckySpeedway-1.0.0.zip",
+   "sha256": "6d90c643e891d3d9d9a70cf33018926c34173d1a5987a1643e40e4cd4f5245e9",
+   "size": 227820629,
+   "credits": [
+    "Kentucky Speedway from NASCAR Heat 5: Monster Games"
+   ]
   }
  },
  "manager": {
@@ -139,5 +187,5 @@
   "sha256": "38d4839bf5600d484afa3f9ccd27d2e11a9eb48df06fe3509184d1ef35494cbc",
   "notes": "Fixes 'urlopen error ... unable to get local issuer certificate' on some PCs: when Python's HTTPS certificate check fails, the Mod Manager now downloads with Windows' own certificate handling instead (every download is still checked against its sha256). Includes everything from 1.0.25 (loader 1.3.5 for NASCAR 26 build 27268730)."
  },
- "updated": "2026-12-10T20:32:44"
+ "updated": "2026-12-13T22:30:04"
 }

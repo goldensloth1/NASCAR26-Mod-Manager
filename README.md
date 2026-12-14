@@ -10,7 +10,7 @@ Windows may say "Windows protected your PC" the first time because the app is ne
 
 ## Offline only
 
-Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, switch the Mod Manager to **Online mode (mods off)**: every start of the game then has no mods at all, from the Mod Manager or from Steam, until you switch back to **Offline mode (mods on)**. Your mods stay installed either way.
+Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, press **Play online (no mods)** in the Mod Manager: that start of the game has no mods at all, and your mods are back the next time you start the game normally.
 
 ## Tracks and mods
 
@@ -25,7 +25,11 @@ Mods are for offline play only. With mods installed, NASCAR 26 closes itself the
 | Camera Tool + Virtual Mirror | 1.0.4 | [CameraToolVirtualMirror-1.0.4.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/camera-tool-1.0.4/CameraToolVirtualMirror-1.0.4.zip) (30.6 MB) |
 | Controller Rumble | 1.0.2 | [ControllerRumble-1.0.2.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/controller-rumble-1.0.2/ControllerRumble-1.0.2.zip) (160.6 KB) |
 | Free Cam | 1.0.10 | [FreeCam-1.0.10.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/freecam-1.0.10/FreeCam-1.0.10.zip) (125.2 KB) |
+| Kentucky Speedway | 1.0.0 | [KentuckySpeedway-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/kentucky-1.0.0/KentuckySpeedway-1.0.0.zip) (217.3 MB) |
 | Mexico City - Autódromo Hermanos Rodríguez (NASCAR layout) | 1.5.12 | [MexicoCity-1.5.12.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/mexico-1.5.12/MexicoCity-1.5.12.zip) (179.4 MB) |
+| Road America | 1.0.0 | [RoadAmerica-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/roadamerica-1.0.0/RoadAmerica-1.0.0.zip) (221.9 MB) |
+| Sebring International Raceway (Raceday) | 1.0.0 | [SebringInternationalRaceway-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/sebring-1.0.0/SebringInternationalRaceway-1.0.0.zip) (491.2 MB) |
+| Spa-Francorchamps | 1.0.0 | [SpaFrancorchamps-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/spa-1.0.0/SpaFrancorchamps-1.0.0.zip) (190.8 MB) |
 
 ## Free Cam controls
 
@@ -64,6 +68,10 @@ Fly with **F5** when you use a controller: with F6 the controller also still dri
 - Auto Club Speedway for Assetto Corsa (619_fontana22): simracertgirl (ported from NASCAR Heat 5)
 - acu_mexico_2021: ACU (Assetto Corsa Union)
 - tyre wall model (tyrewall2x3.kn5): VRC
+- Road America for Assetto Corsa - https://www.overtake.gg/downloads/road-america.32732/: LilSki
+- Sebring 2021 for Assetto Corsa - https://www.overtake.gg/downloads/sebring-2021.13374/: Reboot Team
+- Spa-Francorchamps 2022 for Assetto Corsa - https://www.overtake.gg/downloads/spa-francorchamps-2022.50090/: original mod author (see link)
+- Kentucky Speedway from NASCAR Heat 5: Monster Games
 
 ## Updates
 
