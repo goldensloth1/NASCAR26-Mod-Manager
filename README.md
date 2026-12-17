@@ -4,7 +4,7 @@ Install tracks and mods for NASCAR 26 by dragging them onto a window. It keeps t
 
 ## Download
 
-**[NASCAR 26 Mod Manager 1.0.26](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.26/NASCAR26-ModManager-1.0.26.zip)** - unzip it anywhere (e.g. Documents), start `NASCAR26 Mod Manager.exe`, then drag a track or mod `.zip` onto its window.
+**[NASCAR 26 Mod Manager 1.0.27](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.27/NASCAR26-ModManager-1.0.27.zip)** - unzip it anywhere (e.g. Documents), start `NASCAR26 Mod Manager.exe`, then drag a track or mod `.zip` onto its window.
 
 Windows may say "Windows protected your PC" the first time because the app is new: click **More info**, then **Run anyway**.
 
@@ -18,18 +18,18 @@ Mods are for offline play only. With mods installed, NASCAR 26 closes itself the
 |---|---|---|
 | AI Race Sim | 1.0.0 | [AIRaceSim-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/ai-driver-1.0.0/AIRaceSim-1.0.0.zip) (188.6 KB) |
 | AI Stability Fix | 1.0.2 | [AIStabilityFix-1.0.2.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/ai-stability-fix-1.0.2/AIStabilityFix-1.0.2.zip) (114.8 KB) |
-| All Tracks - every track in every series | 1.0.3 | [AllTracks-1.0.3.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/alltracks-1.0.3/AllTracks-1.0.3.zip) (660.4 MB) |
 | Auto Club Speedway (Fontana) | 0.4.1 | [AutoClubSpeedway-0.4.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/autoclub-0.4.1/AutoClubSpeedway-0.4.1.zip) (183.3 MB) |
 | Blowover | 1.0.0 | [Blowover-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/blowover-1.0.0/Blowover-1.0.0.zip) (123.3 KB) |
 | Broadcast Tickers | 1.0.1 | [BroadcastTickers-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/broadcast-overlay-1.0.1/BroadcastTickers-1.0.1.zip) (157.6 MB) |
-| Camera Tool + Virtual Mirror | 1.0.5 | [CameraToolVirtualMirror-1.0.5.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/camera-tool-1.0.5/CameraToolVirtualMirror-1.0.5.zip) (30.6 MB) |
+| Camera Tool + Virtual Mirror | 1.0.6 | [CameraToolVirtualMirror-1.0.6.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/camera-tool-1.0.6/CameraToolVirtualMirror-1.0.6.zip) (30.6 MB) |
 | Controller Rumble | 1.0.2 | [ControllerRumble-1.0.2.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/controller-rumble-1.0.2/ControllerRumble-1.0.2.zip) (160.6 KB) |
+| Every Track in Every Series | 1.0.4 | [EveryTrackinEverySeries-1.0.4.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/alltracks-1.0.4/EveryTrackinEverySeries-1.0.4.zip) (662.5 MB) |
 | Free Cam | 1.0.10 | [FreeCam-1.0.10.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/freecam-1.0.10/FreeCam-1.0.10.zip) (125.2 KB) |
-| Kentucky Speedway | 1.0.0 | [KentuckySpeedway-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/kentucky-1.0.0/KentuckySpeedway-1.0.0.zip) (217.3 MB) |
+| Kentucky Speedway | 1.0.1 | [KentuckySpeedway-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/kentucky-1.0.1/KentuckySpeedway-1.0.1.zip) (217.5 MB) |
 | Mexico City - Autódromo Hermanos Rodríguez (NASCAR layout) | 1.5.12 | [MexicoCity-1.5.12.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/mexico-1.5.12/MexicoCity-1.5.12.zip) (179.4 MB) |
-| Road America | 1.0.0 | [RoadAmerica-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/roadamerica-1.0.0/RoadAmerica-1.0.0.zip) (221.9 MB) |
-| Sebring International Raceway (Raceday) | 1.0.0 | [SebringInternationalRaceway-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/sebring-1.0.0/SebringInternationalRaceway-1.0.0.zip) (491.2 MB) |
-| Spa-Francorchamps | 1.0.0 | [SpaFrancorchamps-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/spa-1.0.0/SpaFrancorchamps-1.0.0.zip) (190.8 MB) |
+| Road America | 1.0.1 | [RoadAmerica-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/roadamerica-1.0.1/RoadAmerica-1.0.1.zip) (222.1 MB) |
+| Sebring International Raceway (Raceday) | 1.0.1 | [SebringInternationalRaceway-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/sebring-1.0.1/SebringInternationalRaceway-1.0.1.zip) (491.4 MB) |
+| Spa-Francorchamps | 1.0.1 | [SpaFrancorchamps-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/spa-1.0.1/SpaFrancorchamps-1.0.1.zip) (191.0 MB) |
 
 ## Free Cam controls
 
