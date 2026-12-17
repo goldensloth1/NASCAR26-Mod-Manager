@@ -10,7 +10,7 @@ Windows may say "Windows protected your PC" the first time because the app is ne
 
 ## Offline only
 
-Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, press **Play online (no mods)** in the Mod Manager: that start of the game has no mods at all, and your mods are back the next time you start the game normally.
+Mods are for offline play only. With mods installed, NASCAR 26 closes itself the moment it starts going online (the online menu, lobbies, invites, live events, online races), and every DLL mod runs only while that lock is on. To race online, switch the Mod Manager to **Online mode (mods off)**: every start of the game then has no mods at all, from the Mod Manager or from Steam, until you switch back to **Offline mode (mods on)**. Your mods stay installed either way.
 
 ## Tracks and mods
 
@@ -22,7 +22,7 @@ Mods are for offline play only. With mods installed, NASCAR 26 closes itself the
 | Auto Club Speedway (Fontana) | 0.4.1 | [AutoClubSpeedway-0.4.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/autoclub-0.4.1/AutoClubSpeedway-0.4.1.zip) (183.3 MB) |
 | Blowover | 1.0.0 | [Blowover-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/blowover-1.0.0/Blowover-1.0.0.zip) (123.3 KB) |
 | Broadcast Tickers | 1.0.1 | [BroadcastTickers-1.0.1.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/broadcast-overlay-1.0.1/BroadcastTickers-1.0.1.zip) (157.6 MB) |
-| Camera Tool + Virtual Mirror | 1.0.4 | [CameraToolVirtualMirror-1.0.4.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/camera-tool-1.0.4/CameraToolVirtualMirror-1.0.4.zip) (30.6 MB) |
+| Camera Tool + Virtual Mirror | 1.0.5 | [CameraToolVirtualMirror-1.0.5.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/camera-tool-1.0.5/CameraToolVirtualMirror-1.0.5.zip) (30.6 MB) |
 | Controller Rumble | 1.0.2 | [ControllerRumble-1.0.2.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/controller-rumble-1.0.2/ControllerRumble-1.0.2.zip) (160.6 KB) |
 | Free Cam | 1.0.10 | [FreeCam-1.0.10.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/freecam-1.0.10/FreeCam-1.0.10.zip) (125.2 KB) |
 | Kentucky Speedway | 1.0.0 | [KentuckySpeedway-1.0.0.zip](https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/kentucky-1.0.0/KentuckySpeedway-1.0.0.zip) (217.3 MB) |
