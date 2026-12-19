@@ -187,10 +187,10 @@
   }
  },
  "manager": {
-  "version": "1.0.27",
-  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.27/NASCAR26-ModManager-1.0.27.zip",
-  "sha256": "dc19bcc6483f821afb083e3b7f595f3f62e942d54e8deaa2857e63f2efcb7557",
-  "notes": ""
+  "version": "1.0.28",
+  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.28/NASCAR26-ModManager-1.0.28.zip",
+  "sha256": "fef58e6000e4a2b9eb18f5b16188e754bc92a65c6fb0560229de6b18c8c4af4b",
+  "notes": "Finds the game when Steam's information is stored under another app id or when an old NASCAR 26 folder is left in another Steam library (\"can't tell which version of NASCAR 26\" error)."
  },
- "updated": "2026-12-17T16:38:18"
+ "updated": "2026-12-19T16:12:17"
 }
