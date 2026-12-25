@@ -187,10 +187,10 @@
   }
  },
  "manager": {
-  "version": "1.0.28",
-  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.28/NASCAR26-ModManager-1.0.28.zip",
-  "sha256": "fef58e6000e4a2b9eb18f5b16188e754bc92a65c6fb0560229de6b18c8c4af4b",
-  "notes": "Finds the game when Steam's information is stored under another app id or when an old NASCAR 26 folder is left in another Steam library (\"can't tell which version of NASCAR 26\" error)."
+  "version": "1.0.29",
+  "url": "https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/download/v1.0.29/NASCAR26-ModManager-1.0.29.zip",
+  "sha256": "e6113f4bad8c97d12269c0920dda99b597b4da3c41fe5c06d036a0547b90b6d0",
+  "notes": "Tracks from this Mod Manager that are already in the game but missing from your list (put there by an older Mod Manager folder or by hand) are now picked up and updated by themselves, with nothing to click. Fixes the \"brings its own track list\" message that never went away. The \"other mods weren't added with the Mod Manager\" bar is gone; Copy report still lists those files."
  },
- "updated": "2026-12-19T16:12:17"
+ "updated": "2026-12-24T23:33:11"
 }
